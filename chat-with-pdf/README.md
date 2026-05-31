@@ -56,6 +56,7 @@ Then:
 
 ## Resources
 
+- 🎓 [Interactive Course on Learna](https://www.learna.in/course/chat-with-pdf)
 - 📺 [Full Video Series](https://www.youtube.com/playlist?list=PLzjZaW71kMwQX6hly20472hPxNaELxo3j)
 - 📄 [Buy Notes ₹99](https://topmate.io/helloworldbyprince/2116909)
 - 💼 [LinkedIn](https://www.linkedin.com/in/iamprince/)
